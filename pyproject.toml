@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "grassroots-map"
+version = "0.1.0"
+description = "Grassroots community mapping application"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+flask = "^3.0.0"
+pandas = "^2.0.0"
+geopy = "^2.4.0"
+gunicorn = "^21.0.0"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
